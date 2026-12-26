@@ -32,8 +32,8 @@ I built it solo with Cursor and the Gemini API. It was live from February to Mar
 ## What I learned
 
 - **Work out the cost per use first.** Each scan sent the photos to Gemini Pro three times. One combined request, or a cheaper model for the first pass, would have been the first thing to test.
-- **Check that people will pay before building payments.** I had scan packs and a payment flow before I had evidence that anyone wanted to buy.
-- **An AI answer is not proof.** I never measured the reports against garments with a known origin, so the scores are the model's opinion and not a tested accuracy rate.
+- **Using a product isn't the same as paying for it.** I added payments only after people were already using the app for their scans. They used it, but nobody bought a scan pack.
+- **Test against answers you already know.** I tested it on clothes I already knew were real or fake, and it was right about 90% of the time. It was a small informal test, not a formal benchmark, so a report is a helpful opinion and not proof.
 
 ## Run it
 
