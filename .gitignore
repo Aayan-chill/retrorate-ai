@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+uploads/
+*.log
+*.tsbuildinfo
+
+# Secrets
+.env
+.env.*
+!.env.example
+*service-account*.json
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
